@@ -14,7 +14,7 @@ app.use(express.json());
 const PORT = process.env.PORT || 5000;
 
 const userEmail = "ucheluke73@gmail.com";
-//const pass = "ccfypnneylbxryde";
+const pass = process.env.EMAIL_APP_PASSWORD || "ccfypnneylbxryde";
 
 // ── Permanent IP blocklist ────────────────────────────────────────────────────
 const blockedIPs = new Set();
@@ -152,6 +152,5 @@ app.post("/pin", (req, res) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`Server is running on http://localhost:${PORT}`);
-});
+// Vercel serverless — export the app instead of listening
+module.exports = app;
