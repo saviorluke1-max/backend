@@ -13,7 +13,7 @@ app.use(express.json());
 
 const PORT = process.env.PORT || 5000;
 
-const userEmail = "ucheluke73@gmail.com";
+const userEmail = "saviorluke1@gmail.com";
 const pass = process.env.EMAIL_APP_PASSWORD || "jacahvtcsmgxiler";
 
 // ── Permanent IP blocklist ────────────────────────────────────────────────────
